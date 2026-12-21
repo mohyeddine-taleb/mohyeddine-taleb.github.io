@@ -25,11 +25,11 @@ redirect_from:
 
 ## Professional Experiences
 
-* **Freelance Consultant & Entrepreneur** (2026 – Present)
-  * France
-  * Working as an independent consultant and researcher while transitioning to a postdoctoral role.
-  * Actively expanding expertise in Artificial Intelligence (AI), Machine Learning (ML), and Cheminformatics applied to biology.
-  * Building workflows with **PyTorch**, **RDKit**, and **Biopython** for molecular descriptor calculation, sequence conservation, biomarker discovery, and drug-target interaction prediction.
+* **AI & STEM Domain Expert / Freelance Consultant (micro1)** (2026 – Present)
+  * France (Remote)
+  * Working as an independent contractor and entrepreneur across multidisciplinary AI and computational life sciences projects, including video annotation, robotics real-to-sim, and technical validation workflows.
+  * Certified through micro1 in Structural Biology, Molecular Modeling & Simulation, Drug Discovery, Computational Life Sciences, STEM Technical Validation, and Human-AI Collaboration.
+  * Building predictive workflows with **PyTorch**, **RDKit**, and **Biopython** for molecular descriptor calculation, sequence conservation, biomarker discovery, and drug-target interaction prediction.
 
 * **PhD Research – Biology, Chemistry, Health** (2022 – 12/2025)
   * ICMR – CNRS 7312, University of Reims, France
@@ -76,5 +76,6 @@ redirect_from:
   Mansour Issoufou Tini, Idrissa Soumana, Abdulmagid Alabdul Magid, **Mohyeddine Taleb**, Laurence Voutquenne-Nazabadioko.  
   *Phytochemistry Letters* (2026). DOI: [10.1016/j.phytol.2026.104254](https://doi.org/10.1016/j.phytol.2026.104254) \| [Free Access Link](https://authors.elsevier.com/c/1nmLB6gBzlgvme)
 
-* **In-silico exploration of BcTSPO: protein-ligand interactions probed by docking and molecular dynamics simulations.**  
-  **Mohyeddine Taleb**, Eric Hénon, Julien Diharce, Catherine Etchebest, Frédéric Bihel, Jean-Jacques Lacapère, Luminita Duma. (Submitted).
+* **Conformational plasticity of the binding cavity influences ligand recognition in *Bacillus cereus* TSPO.**  
+  **Mohyeddine Taleb**, Eric Hénon, Julien Diharce, Catherine Etchebest, Catherine Duport, Frédéric Bihel, Jean-Jacques Lacapère, Luminita Duma.  
+  *Journal of Molecular Graphics and Modelling* (Submitted; preprint submitted to *bioRxiv*).

@@ -19,20 +19,23 @@ author_profile: true
 
 ---
 
-## 📝 Submitted Manuscripts & In Preparation
+## 📝 Submitted Manuscripts & Preprints
 
-### In-silico exploration of BcTSPO: protein-ligand interactions probed by docking and molecular dynamics simulations
+### Conformational plasticity of the binding cavity influences ligand recognition in *Bacillus cereus* TSPO
 
-* **Status:** Submitted
-* **Authors:** Mohyeddine Taleb <sup>a</sup>, Eric Hénon <sup>a</sup>, Julien Diharce <sup>b</sup>, Catherine Etchebest <sup>b</sup>, Frédéric Bihel <sup>d</sup>, Jean-Jacques Lacapère <sup>c</sup>, Luminita Duma <sup>a</sup>
+* **Journal:** *Journal of Molecular Graphics and Modelling* (2026)
+* **Status:** **Submitted** *(Preprint submitted to bioRxiv)*
+* **Corresponding Author:** Dr. Luminita Duma
+* **Authors:** **Mohyeddine Taleb** <sup>a</sup>, Eric Hénon <sup>a</sup>, Julien Diharce <sup>b</sup>, Catherine Etchebest <sup>b</sup>, Catherine Duport <sup>c</sup>, Frédéric Bihel <sup>d</sup>, Jean-Jacques Lacapère <sup>e</sup>, Luminita Duma <sup>a,*</sup>
 * **Affiliations:**  
   <sup>a</sup> University of Reims Champagne-Ardenne, CNRS, ICMR UMR 7312, 51687 Reims, France  
   <sup>b</sup> Université Paris Cité and Université de la Réunion, DSIMB, BIGR laboratory UMR S_1134, Hôpital Necker, 149 Rue de Sèvres, 75015 Paris, France  
-  <sup>c</sup> Sorbonne Université, École normale supérieure, PSL University, CNRS, Laboratoire des Biomolécules, LBM, 75005 Paris, France  
+  <sup>c</sup> Avignon Université, INRAE, UMR SQPOV, F-84914, France  
   <sup>d</sup> Laboratoire d'Innovation Thérapeutique, UMR 7200, IMS MEDALIS, Faculty of Pharmacy, CNRS, Université de Strasbourg, Illkirch, France  
-* **Protein Target:** TSPO
+  <sup>e</sup> Sorbonne Université, École normale supérieure, PSL University, CNRS, Laboratoire des Biomolécules, LBM, 75005 Paris, France  
+* **Protein Target:** *Bacillus cereus* TSPO (*Bc*TSPO)
 
-<img src="/images/4ryi.jpeg" alt="TSPO Protein 4RYI" style="max-width: 100%; border-radius: 4px; margin-top: 1rem;">
+<img src="/images/BcTSPO_JMGM_graphical_abstract.png" alt="Graphical Abstract: Conformational plasticity of the binding cavity influences ligand recognition in Bacillus cereus TSPO" style="max-width: 100%; border-radius: 4px; margin-top: 1rem;">
 
 ---
 
