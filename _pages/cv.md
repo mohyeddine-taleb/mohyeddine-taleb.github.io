@@ -72,10 +72,10 @@ redirect_from:
 
 ## Publications
 
+* **Conformational plasticity of the binding cavity influences ligand recognition in *Bacillus cereus* TSPO.**  
+  **Mohyeddine Taleb**, Eric Hénon, Julien Diharce, Catherine Etchebest, Catherine Duport, Frédéric Bihel, Jean-Jacques Lacapère, Luminita Duma.  
+  *Computational Biology and Chemistry* (Submitted; *bioRxiv* Preprint DOI: [10.64898/2026.12.20.775625](https://doi.org/10.64898/2026.12.20.775625)).
+
 * **Isolation, in vitro acetylcholinesterase inhibitory activity, molecular docking, and in silico ADME analysis of compounds from *Cadaba farinosa* roots.**  
   Mansour Issoufou Tini, Idrissa Soumana, Abdulmagid Alabdul Magid, **Mohyeddine Taleb**, Laurence Voutquenne-Nazabadioko.  
   *Phytochemistry Letters* (2026). DOI: [10.1016/j.phytol.2026.104254](https://doi.org/10.1016/j.phytol.2026.104254) \| [Free Access Link](https://authors.elsevier.com/c/1nmLB6gBzlgvme)
-
-* **Conformational plasticity of the binding cavity influences ligand recognition in *Bacillus cereus* TSPO.**  
-  **Mohyeddine Taleb**, Eric Hénon, Julien Diharce, Catherine Etchebest, Catherine Duport, Frédéric Bihel, Jean-Jacques Lacapère, Luminita Duma.  
-  *bioRxiv* Preprint (2026). DOI: [10.64898/2026.12.20.775625](https://doi.org/10.64898/2026.12.20.775625) *(Manuscript under submission for peer review)*.

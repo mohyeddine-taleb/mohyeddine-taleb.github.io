@@ -5,27 +5,13 @@ permalink: /publications/
 author_profile: true
 ---
 
-## 📄 Peer-Reviewed Published Articles
-
-### Isolation, in vitro acetylcholinesterase inhibitory activity, molecular docking, and in silico ADME analysis of compounds from *Cadaba farinosa* roots
-
-* **Journal:** *Phytochemistry Letters* (2026)
-* **Status:** **Published**
-* **Authors:** Mansour Issoufou Tini, Idrissa Soumana, Abdulmagid Alabdul Magid, Mohyeddine Taleb, Laurence Voutquenne-Nazabadioko
-* **DOI:** [10.1016/j.phytol.2026.104254](https://doi.org/10.1016/j.phytol.2026.104254)
-* **Access Link:** [📖 Read Article via Elsevier Share Link](https://authors.elsevier.com/c/1nmLB6gBzlgvme) *(Free access)* \| [Publisher Page (ScienceDirect)](https://doi.org/10.1016/j.phytol.2026.104254)
-
-<img src="/images/article1.png" alt="Cadaba farinosa AChE sequence alignment and docking superposition" style="max-width: 100%; border-radius: 4px; margin-top: 1rem;">
-
----
-
 ## 📝 Submitted Manuscripts & Preprints
 
 ### Conformational plasticity of the binding cavity influences ligand recognition in *Bacillus cereus* TSPO
 
-* **Preprint Server:** *bioRxiv* (2026)
-* **Status:** **Preprint Available** *(Under submission for peer review)*
-* **DOI:** [10.64898/2026.12.20.775625](https://doi.org/10.64898/2026.12.20.775625)
+* **Journal:** *Computational Biology and Chemistry* (2026)
+* **Status:** **Submitted** *(Preprint available on bioRxiv)*
+* **Preprint DOI:** [10.64898/2026.12.20.775625](https://doi.org/10.64898/2026.12.20.775625)
 * **Access Link:** [📖 Read Preprint on bioRxiv](https://doi.org/10.64898/2026.12.20.775625)
 * **Corresponding Author:** Dr. Luminita Duma
 * **Authors:** **Mohyeddine Taleb** <sup>a</sup>, Eric Hénon <sup>a</sup>, Julien Diharce <sup>b</sup>, Catherine Etchebest <sup>b</sup>, Catherine Duport <sup>c</sup>, Frédéric Bihel <sup>d</sup>, Jean-Jacques Lacapère <sup>e</sup>, Luminita Duma <sup>a,*</sup>
@@ -38,6 +24,20 @@ author_profile: true
 * **Protein Target:** *Bacillus cereus* TSPO (*Bc*TSPO)
 
 <img src="/images/BcTSPO_JMGM_graphical_abstract.png" alt="Graphical Abstract: Conformational plasticity of the binding cavity influences ligand recognition in Bacillus cereus TSPO" style="max-width: 100%; border-radius: 4px; margin-top: 1rem;">
+
+---
+
+## 📄 Peer-Reviewed Published Articles
+
+### Isolation, in vitro acetylcholinesterase inhibitory activity, molecular docking, and in silico ADME analysis of compounds from *Cadaba farinosa* roots
+
+* **Journal:** *Phytochemistry Letters* (2026)
+* **Status:** **Published**
+* **Authors:** Mansour Issoufou Tini, Idrissa Soumana, Abdulmagid Alabdul Magid, Mohyeddine Taleb, Laurence Voutquenne-Nazabadioko
+* **DOI:** [10.1016/j.phytol.2026.104254](https://doi.org/10.1016/j.phytol.2026.104254)
+* **Access Link:** [📖 Read Article via Elsevier Share Link](https://authors.elsevier.com/c/1nmLB6gBzlgvme) *(Free access)* \| [Publisher Page (ScienceDirect)](https://doi.org/10.1016/j.phytol.2026.104254)
+
+<img src="/images/article1.png" alt="Cadaba farinosa AChE sequence alignment and docking superposition" style="max-width: 100%; border-radius: 4px; margin-top: 1rem;">
 
 ---
 
