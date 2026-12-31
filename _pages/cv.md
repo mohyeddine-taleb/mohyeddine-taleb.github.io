@@ -78,4 +78,4 @@ redirect_from:
 
 * **Conformational plasticity of the binding cavity influences ligand recognition in *Bacillus cereus* TSPO.**  
   **Mohyeddine Taleb**, Eric Hénon, Julien Diharce, Catherine Etchebest, Catherine Duport, Frédéric Bihel, Jean-Jacques Lacapère, Luminita Duma.  
-  *Journal of Molecular Graphics and Modelling* (Submitted; preprint submitted to *bioRxiv*).
+  *bioRxiv* Preprint (2026). DOI: [10.64898/2026.12.20.775625](https://doi.org/10.64898/2026.12.20.775625) *(Manuscript under submission for peer review)*.

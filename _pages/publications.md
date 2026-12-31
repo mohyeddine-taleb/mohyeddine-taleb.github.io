@@ -23,8 +23,10 @@ author_profile: true
 
 ### Conformational plasticity of the binding cavity influences ligand recognition in *Bacillus cereus* TSPO
 
-* **Journal:** *Journal of Molecular Graphics and Modelling* (2026)
-* **Status:** **Submitted** *(Preprint submitted to bioRxiv)*
+* **Preprint Server:** *bioRxiv* (2026)
+* **Status:** **Preprint Available** *(Under submission for peer review)*
+* **DOI:** [10.64898/2026.12.20.775625](https://doi.org/10.64898/2026.12.20.775625)
+* **Access Link:** [📖 Read Preprint on bioRxiv](https://doi.org/10.64898/2026.12.20.775625)
 * **Corresponding Author:** Dr. Luminita Duma
 * **Authors:** **Mohyeddine Taleb** <sup>a</sup>, Eric Hénon <sup>a</sup>, Julien Diharce <sup>b</sup>, Catherine Etchebest <sup>b</sup>, Catherine Duport <sup>c</sup>, Frédéric Bihel <sup>d</sup>, Jean-Jacques Lacapère <sup>e</sup>, Luminita Duma <sup>a,*</sup>
 * **Affiliations:**  
